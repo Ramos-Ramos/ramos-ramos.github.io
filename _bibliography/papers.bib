@@ -117,7 +117,7 @@
     }
 }
 
-@inproceedings{Ramos_2025_WACV,
+@inproceedings{ramos2025no,
     abbr={WACV 2025},
     bibtex_show={true},
     author={Ramos, Patrick and Gonthier, Nicolas and Khan, Selina and Nakashima, Yuta and Garcia, Noa},
@@ -125,8 +125,20 @@
     booktitle={WACV},
     year={2025},
     url={https://arxiv.org/abs/2412.06286},
-    pdf={https://openaccess.thecvf.com/content/WACV2025/papers/Ramos_No_Annotations_for_Object_Detection_in_Art_through_Stable_Diffusion_WACV_2025_paper.pdf},
+    pdf={https://arxiv.org/pdf/2412.06286},
     html={https://arxiv.org/abs/2412.06286},
     abstract={Object detection in art is a valuable tool for the digital humanities, as it allows for faster identification of objects in artistic and historical images compared to humans. However, annotating such images poses significant challenges due to the need for specialized domain expertise. We present NADA (n annotations for detection in art), a pipeline that leverages diffusion models’ art-related knowledge for object detection in paintings without the need for full bounding box supervision. Our method, which supports both weakly-supervised and zero-shot scenarios and does not require any fine-tuning of its pretrained components, consists of a class proposer based on large vision-language models and a class-conditioned detector based on Stable Diffusion. NADA is evaluated on two artwork datasets, ArtDL 2.0 and IconArt, outperforming prior work in weakly-supervised detection, while being the first work for zero-shot object detection in art. Code is available at https://github.com/patrick-john-ramos/nada}
 }
 
+@inproceedings{ramos2026label,
+  abbr={ACCV 2025},
+  bibtex_show={true},
+  title={Label by Looking, Steer by Thinking: Visual Concept Labeling and Intervention},
+  author={Ramos, Patrick and Nakashima, Yuta and Garcia, Noa},
+  booktitle={ACCV},
+  year={2026},
+  url={https://arxiv.org/abs/2612.00783},
+  pdf={https://arxiv.org/pdf/2612.00783},
+  html={https://arxiv.org/abs/2612.00783},
+  abstract={Concept-based representations that decompose images into sets of disentangled visual concepts increase interpretability and enable precise feature intervention. However, most approaches interpret concepts using a limited pre-defined vocabulary, require training on curated concept label data, or generate multiple images for hypothesis testing. Furthermore, they manually inspect concepts to determine which ones should be intervened on. We propose a modular framework for automatic concept labeling and intervention which uses a visually grounded captioner and an LLM to 1) label concepts in an open-ended, training-free manner that does not require multiple image generations; and 2) identify features to intervene on without manual inspection. We use our pipeline to label concepts in an SAE and show that compared to labels from pre-defined vocabularies, our open-ended labels are more expressive and descriptive of nuanced concepts. We further evaluate our pipeline on feature intervention by mitigating shortcut features in image classification, demonstrating competitive and improved results without manually identifying concepts to ablate. Code is available at https://github.com/patrick-john-ramos/label-by-looking}
+}
