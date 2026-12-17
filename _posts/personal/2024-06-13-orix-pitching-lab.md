@@ -75,7 +75,6 @@ Of the rotation they've had in May since Miyagi's injury, he's been the best dom
 
 <!-- Speaking of shoving, what else makes Sotani so special, aside from being the latest Orix whiz kid? He throws 92 mph, which in Japan is apparently already quite good for a lefty. He's currently []th percentile in fastball velo for left handed pitchers with at least 100 fastballs thrown. -->
 
-
 <div class="l-body" align="center">
   <iframe src="{{ '/assets/plotly/orix_pitching_lab/npb_lhp_fb.html' | relative_url }}" frameborder='0' scrolling='no' height="500px" width="100%" style="border: 1px dashed grey;"></iframe>
 </div>
@@ -126,7 +125,6 @@ Orix doesn't only have elite starters, but they've also put out lights-out relie
   <iframe src="{{ '/assets/plotly/orix_pitching_lab/orix_bullpen.html' | relative_url }}" frameborder='0' scrolling='no' height="500" width="100%" style="border: 1px dashed grey;"></iframe>
 </div>
 <div class='caption'>Even if his 0.00 ERA can't continue forever, Kotajima's FIP is still competitive among Orix bullpen arms and he's consuming innings while doing it. Only an NPB veteran (Kazutomo Iguchi) and an MLB veteran (Andres Machado) players have better FIP and more innings. Remember, Kotajima is keeping up as a rookie.</div>
-
 
 Even if Seiryu Kotajima may be experiencing some luck right now, it looks like Orix have found a new shut down option for their bullpen this season.
 
@@ -180,6 +178,6 @@ Anyway, that's the list. We probably missed some good names to include here, and
 
 ### Data Sources:
 
- - [ぼおのの日記](https://bo-no05.hatenadiary.org/)
- - [ベースボール週刊](https://sp.baseball.findfriends.jp/)
- - [baseballdata](https://baseballdata.jp/)
+- [ぼおのの日記](https://bo-no05.hatenadiary.org/)
+- [ベースボール週刊](https://sp.baseball.findfriends.jp/)
+- [baseballdata](https://baseballdata.jp/)

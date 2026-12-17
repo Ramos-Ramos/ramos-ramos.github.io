@@ -20,9 +20,9 @@ toc:
 bibliography: 2024-06-09-maus-empathic-unsettlement.bib
 ---
 
-*This was an essay I wrote for an English class when I was a freshmen in college around 2018-2019. I decided to cut down the title, add sections, and share it here.*
+_This was an essay I wrote for an English class when I was a freshmen in college around 2018-2019. I decided to cut down the title, add sections, and share it here._
 
-*Content Warning: This essay discusses and displays scenes from Maus that some may find disturbing.*
+_Content Warning: This essay discusses and displays scenes from Maus that some may find disturbing._
 
 ## Maus and empathic unsettlement
 
@@ -36,7 +36,7 @@ In arguing how Maus exemplifies empathic unsettlement, it is important to first 
 
 ## Frame-story structure and psychic distance
 
-One way empathic unsettlement can be seen in Maus is through the presence of a psychic distance. Psychic distance is a term coined by Gardner to describe the distance from the text felt by the reader.<d-footnote>See Gardner (1984), 111.</d-footnote> This paper contends that psychic distance can be seen in Maus due to its frame story structure, or “a story which contains another story or series of stories” according to Clute’s and Grant’s *Encyclopedia of Fantasy*.<d-footnote>See Clute, Grant (1999), 365.</d-footnote> Maus evidently uses such a structure as Vladek’s story is not told directly but rather is inserted into a larger narrative as an interview conducted by Art. By framing Vladek’s story as an interview with a separate protagonist, psychic distance is implied between the narrative and the reader due to the distracting topic changes, which are a part and parcel of interviews, that often disrupt Vladek’s narrative.
+One way empathic unsettlement can be seen in Maus is through the presence of a psychic distance. Psychic distance is a term coined by Gardner to describe the distance from the text felt by the reader.<d-footnote>See Gardner (1984), 111.</d-footnote> This paper contends that psychic distance can be seen in Maus due to its frame story structure, or “a story which contains another story or series of stories” according to Clute’s and Grant’s _Encyclopedia of Fantasy_.<d-footnote>See Clute, Grant (1999), 365.</d-footnote> Maus evidently uses such a structure as Vladek’s story is not told directly but rather is inserted into a larger narrative as an interview conducted by Art. By framing Vladek’s story as an interview with a separate protagonist, psychic distance is implied between the narrative and the reader due to the distracting topic changes, which are a part and parcel of interviews, that often disrupt Vladek’s narrative.
 
 <div class="row mt-3">
     <div class="col-sm mt-3 mt-md-0">
@@ -67,7 +67,7 @@ Empathic unsettlement also seems to be implied through Spiegelman’s use of ant
     The typical association between anthropomorphic animals and fantasy and humor dampens the traumatic events in Maus by portraying characters as animals.
 </div>
 
-The anthropomorphism of animals is commonly found in children’s literature, and among Markowsky’s explanations for this are the emboldening of fantasy elements and humor.<d-footnote>See Markowsky (1975), 461.</d-footnote> Markowsky appears justified in these arguments in examples of the fantastical talking rabbits of *Rabbit Hill* and the humorous Toad of *The Wind in the Willows*.<d-footnote>Ibid.</d-footnote> However, when anthropomorphic animals are used in Maus, there remains nothing fantastical or humorous about the horrors Vladek experienced, which include witnessing a Nazi swinging a child against a wall in the ghetto<d-footnote>See Maus I: A Survivor's Tale: My Father Bleeds History, 108.</d-footnote> and walking on the heads of corpses crowding the lavatory corridor in Auschwitz.<d-footnote>See Maus II: A Survivor's Tale: And Here My Troubles Began, 95.</d-footnote>
+The anthropomorphism of animals is commonly found in children’s literature, and among Markowsky’s explanations for this are the emboldening of fantasy elements and humor.<d-footnote>See Markowsky (1975), 461.</d-footnote> Markowsky appears justified in these arguments in examples of the fantastical talking rabbits of _Rabbit Hill_ and the humorous Toad of _The Wind in the Willows_.<d-footnote>Ibid.</d-footnote> However, when anthropomorphic animals are used in Maus, there remains nothing fantastical or humorous about the horrors Vladek experienced, which include witnessing a Nazi swinging a child against a wall in the ghetto<d-footnote>See Maus I: A Survivor's Tale: My Father Bleeds History, 108.</d-footnote> and walking on the heads of corpses crowding the lavatory corridor in Auschwitz.<d-footnote>See Maus II: A Survivor's Tale: And Here My Troubles Began, 95.</d-footnote>
 
 The personal thoughts of both father and son further reflect the tragic nature of the events that the former had to endure. Although thanking God in the past that his first son Richieu did not suffer the fate of the child swung against the wall (although in reality Richieu did indeed die, albeit through poison),<d-footnote>See Maus I: A Survivor's Tale: My Father Bleeds History, 108.</d-footnote> Vladek in the present ruminates how in Auschwitz, “God didn’t come.” This change in perspective on God between the past and the present implies that the trauma experienced at the camp was enough to disturb Vladek’s faith. When Art’s wife comments “It’s a miracle he [Vladek] survived,” Art replies “Uh-huh. But in some ways he didn’t.”<d-footnote>See Maus II: A Survivor's Tale: And Here My Troubles Began, 90.</d-footnote> With this statement Art may be referring to how his father continues to be haunted by the Shoah. After all, Vladek has been moaning in his sleep since as early as Art’s childhood.<d-footnote>Ibid., 74.</d-footnote>
 
@@ -88,6 +88,3 @@ In conclusion, this paper, while not assuming the reactions of readers, asserts 
 <d-cite key='brown1993maus' hidden></d-cite>
 <d-cite key='markowsky1975anthropomorphism' hidden></d-cite>
 <d-cite key='lacapra1998history' hidden></d-cite>
-
-
-
