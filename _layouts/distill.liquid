@@ -25,20 +25,19 @@
       </style>
     {% endif %}
 
-    <meta name="twitter:card" content="summary_large_image" />
-    <meta name="twitter:title" content="{{ page.title }}" />
-    <meta name="twitter:description" content="{{ page.description}}" />
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="{{ page.title }}">
+    <meta name="twitter:description" content="{{ page.description}}">
     {% if page.thumbnail %}
-      <meta name="twitter:image" content="{{ site.url }}{{ page.thumbnail }}" />
+      <meta name="twitter:image" content="{{ site.url }}{{ page.thumbnail }}">
     {% endif %}
 
-    <meta property="og:url" content="{{ page.url | absolute_url }}" />
-    <meta property="og:title" content="{{ page.title }}" />
-    <meta property="og:description" content="{{ page.description}}" />
+    <meta property="og:url" content="{{ page.url | absolute_url }}">
+    <meta property="og:title" content="{{ page.title }}">
+    <meta property="og:description" content="{{ page.description}}">
     {% if page.thumbnail %}
-      <meta property="og:image" content="{{ site.url }}{{ page.thumbnail }}" />
+      <meta property="og:image" content="{{ site.url }}{{ page.thumbnail }}">
     {% endif %}
-
   </head>
 
   <d-front-matter>

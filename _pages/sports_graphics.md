@@ -13,8 +13,10 @@ Sometimes we make sports graphics as a hobby. We've also made some things for [Y
 <div class="sports_graphics">
 
 <!-- Generate cards for each project -->
+
 {% assign sorted_sports_graphics = site.sports_graphics | sort: "date" | reverse %}
 {% if page.horizontal %}
+
 <div class="container">
   <div class="row row-cols-1 row-cols-md-2">
   {% for sports_graphic in sorted_sports_graphics %}
